@@ -23,4 +23,4 @@ Before committing to any paid access tier, we want you to verify how everything 
 ## Upgrading to Paid Access
 
 Once your initial trial period concludes and you feel confident in your setup, you can easily transition from the free options to full paid access. Upgrading unlocks extended support, continuous updates, and advanced configuration profiles designed to keep your setup running smoothly through game updates. Simply follow the renewal instructions provided within your user dashboard to apply your new license key and continue enjoying uninterrupted functionality.
-                                                              
+                                                               
